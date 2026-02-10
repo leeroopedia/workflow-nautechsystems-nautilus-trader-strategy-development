@@ -1,0 +1,32 @@
+# EMA Crossover Strategy Configuration
+# ======================================
+# Adjust these parameters to customize the EMA crossover strategy.
+
+# Strategy
+strategy_type: ema_cross
+
+# Instrument
+instrument_id: "BTCUSDT-PERP.BINANCE"
+bar_type: "BTCUSDT-PERP.BINANCE-1-MINUTE-LAST-EXTERNAL"
+
+# Indicator periods
+fast_ema_period: 10
+slow_ema_period: 20
+
+# Position sizing
+trade_size: "0.01"
+
+# Risk management (as a proportion of entry price)
+sl_distance: "0.005"   # 0.5% stop-loss
+tp_distance: "0.010"   # 1.0% take-profit
+
+# Backtest engine
+venue: "BINANCE"
+oms_type: "NETTING"
+account_type: "MARGIN"
+starting_balance: "100000 USDT"
+base_currency: "USDT"
+default_leverage: 10
+
+# Logging
+log_level: "INFO"

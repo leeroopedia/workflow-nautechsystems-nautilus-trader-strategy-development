@@ -1,0 +1,29 @@
+# RSI Mean Reversion Strategy Configuration
+# ============================================
+# Adjust these parameters to customize the RSI mean-reversion strategy.
+
+# Strategy
+strategy_type: rsi_mean_reversion
+
+# Instrument
+instrument_id: "BTCUSDT-PERP.BINANCE"
+bar_type: "BTCUSDT-PERP.BINANCE-5-MINUTE-LAST-EXTERNAL"
+
+# RSI parameters
+rsi_period: 14
+overbought: 70.0
+oversold: 30.0
+
+# Position sizing
+trade_size: "0.01"
+
+# Backtest engine
+venue: "BINANCE"
+oms_type: "NETTING"
+account_type: "MARGIN"
+starting_balance: "100000 USDT"
+base_currency: "USDT"
+default_leverage: 10
+
+# Logging
+log_level: "INFO"
